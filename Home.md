@@ -1,5 +1,7 @@
 # TemporalFocus.jl wiki
 
+![Banner](images/banner.jpg)
+
 **TemporalFocus.jl** is a small, dependency-free Julia package (v0.1.0, Julia ≥ 1.9, `MIT OR Apache-2.0`) of spike-native temporal attention primitives for the Spikenaut ecosystem. Everything works on `Float32` spike events and neuron-indexed readout matrices; there are no tokens, embeddings or plasticity rules here.
 
 Written from `main` at [`793719c`](https://github.com/rmems/TemporalFocus.jl/commit/793719c).
